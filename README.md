@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/margins.gif" alt="A half-screen Notion window switching between Notion's wide margins, where a sentence wraps onto two lines, and Notion KEX's slim margins, where it fits on one" width="100%" />
+  <img src="assets/social-preview.png" alt="Notion KEX poster: the title beside a photocopied Notion page" width="100%" />
 </p>
 
 <h1 align="center">Notion KEX</h1>
@@ -14,6 +14,10 @@
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-24292f?style=flat" alt="Windows 10 and 11" />
   &nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-24292f?style=flat" alt="MIT licence" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/margins.gif" alt="A half-screen Notion window switching between Notion's wide margins, where a sentence wraps onto two lines, and Notion KEX's slim margins, where it fits on one" width="100%" />
 </p>
 
 Notion KEX is the official Notion desktop app with extra features built in: slim page margins in narrow windows, a smooth caret, touchpad pinch zoom and more. It runs inside your installed Notion, with its own page in Notion's menus. Your pages, workspaces and settings keep working, and every feature can be switched off.
